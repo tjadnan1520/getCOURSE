@@ -1,0 +1,62 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Tarek"
+    },
+    {
+      "id": "2",
+      "name": "Jamil"
+    },
+    {
+      "id": "3",
+      "name": "Adnan"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Angular"
+    },
+    {
+      "id": "2",
+      "name": "Java"
+    },
+    {
+      "id": "3",
+      "name": "Python"
+    },
+    {
+      "id": "4",
+      "name": "React"
+    }
+  ],
+  "enrollments": [
+    {
+      "studentId": "1",
+      "studentName": "Tarek",
+      "courses": [
+        "React"
+      ],
+      "id": "oY_OhcXhEM0"
+    },
+    {
+      "studentId": "2",
+      "studentName": "Jamil",
+      "courses": [
+        "Python",
+        "Java"
+      ],
+      "id": "LwdYO2nGYL0"
+    },
+    {
+      "studentId": "3",
+      "studentName": "Adnan",
+      "courses": [
+        "Angular"
+      ],
+      "id": "pBL_Of73PAE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

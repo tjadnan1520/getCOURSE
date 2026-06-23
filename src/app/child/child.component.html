@@ -1,0 +1,33 @@
+<div class="table-card">
+  <h2>Enrollment List</h2>
+
+  <div *ngIf="enrollments.length === 0" class="empty-state">
+    No enrollments found. Please add one above.
+  </div>
+
+  <table *ngIf="enrollments.length > 0">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Student</th>
+        <th>Courses</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let enrollment of enrollments; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ enrollment.studentName }}</td>
+        <td>
+          <span class="badge" *ngFor="let course of enrollment.courses">
+            {{ course }}
+          </span>
+        </td>
+        <td class="actions">
+          <button class="btn-edit" (click)="onEdit(enrollment)">Edit</button>
+          <button class="btn-delete" (click)="onDelete(enrollment.id!)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
